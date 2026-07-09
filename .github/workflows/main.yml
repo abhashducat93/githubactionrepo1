@@ -20,7 +20,7 @@ jobs:
     - name: Deploy to server
       run: |
         # Replace with your deployment commands
-        echo "Deploying to self-hosted server..."
+        echo "Deploying to self-hosted server...."
         # Example commands (customize for your server):
         sudo apt install apache2 -y
         sudo systemctl start apache2
